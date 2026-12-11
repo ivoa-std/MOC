@@ -12,6 +12,8 @@ DOCDATE = 2026-06-01
 # What is it you're writing: NOTE, WD, PR, or REC
 DOCTYPE = WD
 
+IVOA_GROUP = App
+
 # Source files for the TeX document (but the main file must always
 # be called $(DOCNAME).tex
 
@@ -31,6 +33,8 @@ VECTORFIGURES =
 AUX_FILES = 
 
 # Email to upload the document to ivoa.net/documents
-AUTHOR_EMAIL = tdonaldson@stsci.edu
+AUTHOR_EMAIL = francois-xavier.pineau@astro.unistre.fr
 
-include ivoatex/Makefile
+-include ivoatex/Makefile
+
+
