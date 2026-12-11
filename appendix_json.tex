@@ -11,7 +11,10 @@ As for the ASCII MOC serialization, if the best resolution
 of the MOC (MOCORDER) is greater than the greatest stored order, the
 MOCORDER should be provided with an empty index list.
 
-\paragraph{Example of a JSON SMOC or TMOC:}
+Although we expect index arrays to be sorted, we cannot impose
+the same constraint on orders, since JSON object members are considered unordered.
+
+\paragraph{Example of a JSON SMOC:}
 \par\noindent
 \begin{lstlisting}[]
     {"1":[1,2,4], "2":[12,13,14,21,23,25], "8":[]}
