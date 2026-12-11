@@ -33,6 +33,11 @@ jobs:
       with:
         submodules: true
 
+    - name: Install gh (Github CLI)
+      run: |
+        apt-get update
+        apt-get install -y gh
+        git config --global --add safe.directory "$GITHUB_WORKSPACE"
 
     - name: Build the document
       run: make ${{ env.doc_name }}-draft.pdf
